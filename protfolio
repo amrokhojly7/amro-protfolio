@@ -1,0 +1,400 @@
+index.html
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Amro Khojly - Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root {
+      --bg: #f5f5f7;
+      --card: #ffffff;
+      --text: #222222;
+      --muted: #666666;
+      --accent: #2f855a;
+      --border: #e2e8f0;
+      --radius: 14px;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .page {
+      max-width: 960px;
+      margin: 40px auto;
+      padding: 0 16px 40px;
+    }
+
+    header {
+      background: var(--card);
+      border-radius: 24px;
+      padding: 28px 24px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    @media (min-width: 720px) {
+      header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+
+    .name {
+      font-size: 1.8rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+    }
+
+    .role {
+      font-size: 0.98rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .tagline {
+      color: var(--accent);
+      font-weight: 600;
+      margin-top: 6px;
+      font-size: 0.95rem;
+    }
+
+    .contact {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .contact div {
+      margin-top: 4px;
+    }
+
+    main {
+      margin-top: 28px;
+      display: grid;
+      gap: 18px;
+    }
+
+    section {
+      background: var(--card);
+      border-radius: var(--radius);
+      padding: 20px 18px 18px;
+      border: 1px solid var(--border);
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    p {
+      font-size: 0.95rem;
+    }
+
+    .about p + p {
+      margin-top: 8px;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 6px;
+    }
+
+    .chip {
+      font-size: 0.82rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: #1e293b;
+    }
+
+    .columns {
+      display: grid;
+      gap: 12px;
+    }
+
+    @media (min-width: 720px) {
+      .columns {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .job {
+      border-top: 1px solid var(--border);
+      padding-top: 12px;
+      margin-top: 12px;
+    }
+
+    .job:first-of-type {
+      border-top: none;
+      padding-top: 0;
+      margin-top: 0;
+    }
+
+    .job-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 4px;
+      align-items: baseline;
+    }
+
+    .job-title {
+      font-weight: 600;
+      font-size: 0.96rem;
+    }
+
+    .job-meta {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .job ul {
+      margin-top: 6px;
+      padding-left: 18px;
+    }
+
+    .job li {
+      font-size: 0.9rem;
+      margin-bottom: 4px;
+    }
+
+    .lang-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 0.9rem;
+    }
+
+    .pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #f1f5f9;
+      border: 1px solid var(--border);
+      font-size: 0.85rem;
+    }
+
+    .contact-section p {
+      font-size: 0.9rem;
+    }
+
+    .highlight {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .arabic-note {
+      margin-top: 8px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div>
+        <div class="name">Amro Khojly</div>
+        <div class="role">
+          Computer Science Graduate · UX/UI & Graphic Designer · IT & Operations
+        </div>
+        <div class="tagline">
+          Blending design, technology, and operations to create simple, efficient digital experiences.
+        </div>
+      </div>
+      <div class="contact">
+        <div>📍 Saudi Arabia – Al-Madinah Al-Munawwarah</div>
+        <div>📱 +966538152801</div>
+        <div>📧 amro.khojly108@gmail.com</div>
+      </div>
+    </header>
+
+    <main>
+      <!-- About -->
+      <section class="about">
+        <h2>About</h2>
+        <p>
+          I am a Computer Science graduate with hands-on experience across design, technology, and operations.
+          I work comfortably between theoretical concepts like data analysis and systems thinking, and practical work
+          such as UX/UI design, graphic design, WordPress/Shopify, and IT support.
+        </p>
+        <p>
+          I enjoy organizing processes, solving problems, and making digital experiences simpler and clearer for people.
+          My background in operations and data gives me a strong sense of structure, while my design work lets me bring
+          ideas to life visually.
+        </p>
+      </section>
+
+      <!-- Skills -->
+      <section>
+        <h2>Skills</h2>
+        <div class="columns">
+          <div>
+            <p><strong>Technical</strong></p>
+            <div class="chips">
+              <span class="chip">UI Design</span>
+              <span class="chip">UX Design</span>
+              <span class="chip">Graphic Design</span>
+              <span class="chip">IT Support</span>
+              <span class="chip">Data Entry</span>
+              <span class="chip">WordPress</span>
+              <span class="chip">Shopify</span>
+              <span class="chip">Microsoft Office</span>
+              <span class="chip">Documentation & Reporting</span>
+            </div>
+          </div>
+          <div>
+            <p><strong>Soft Skills</strong></p>
+            <div class="chips">
+              <span class="chip">Time Management</span>
+              <span class="chip">Teamwork</span>
+              <span class="chip">Communication</span>
+              <span class="chip">Problem Solving</span>
+              <span class="chip">Prioritization</span>
+              <span class="chip">Attention to Detail</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience (as portfolio) -->
+      <section>
+        <h2>Experience</h2>
+
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title">Parking Supervisor – Makan Parking Company</div>
+            <div class="job-meta">2024 – Present · Al-Madinah, Saudi Arabia</div>
+          </div>
+          <ul>
+            <li>Supervise daily parking operations and manage staff schedules.</li>
+            <li>Implemented an improved ticketing and workflow system, increasing efficiency by <strong>30%</strong>.</li>
+            <li>Enhanced communication between shifts, reducing customer waiting time by <strong>25%</strong>.</li>
+            <li>Support management with reporting, documentation, and operational analysis.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title">Part-time Designer (Graphic & UI) – Serti Platform</div>
+            <div class="job-meta">2024 – Present · Remote</div>
+          </div>
+          <ul>
+            <li>Designed visuals and digital content for online campaigns and platform updates.</li>
+            <li>Collaborated with developers and marketing to maintain consistent design language.</li>
+            <li>Improved UI aesthetics and engagement, increasing client satisfaction by <strong>40%</strong>.</li>
+            <li>Created UX-friendly layouts that enhanced user experience metrics by <strong>20%</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title">Distribution & Operations Officer – Phoenix Company</div>
+            <div class="job-meta">Jan 2024 – Jul 2024 · Khartoum, Sudan</div>
+          </div>
+          <ul>
+            <li>Managed distribution network for imported products to restaurants and retailers.</li>
+            <li>Negotiated and maintained contracts with over <strong>50+</strong> clients.</li>
+            <li>Coordinated shipments, achieving a <strong>95%</strong> on-time delivery rate.</li>
+            <li>Reduced operational errors by <strong>15%</strong> through better documentation and checks.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title">Social Media & Operations Supervisor – Mr. Indomie Restaurant</div>
+            <div class="job-meta">Apr 2022 – Apr 2023 · Khartoum, Sudan</div>
+          </div>
+          <ul>
+            <li>Led social media and digital campaigns, increasing engagement by <strong>60%</strong>.</li>
+            <li>Supervised a team of 10+ staff and managed schedules, stock, and performance.</li>
+            <li>Analyzed customer feedback, improving satisfaction by <strong>35%</strong>.</li>
+            <li>Maintained inventory reports and streamlined product flow.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title">Graphic Designer – Samaverce Software</div>
+            <div class="job-meta">Feb 2022 – Apr 2023 · Khartoum, Sudan</div>
+          </div>
+          <ul>
+            <li>Developed creative designs for marketing, web, and print.</li>
+            <li>Produced over <strong>100</strong> graphic assets for campaigns and branding.</li>
+            <li>Worked with developers to align UI/UX across digital products.</li>
+            <li>Helped increase brand visibility by <strong>45%</strong> through engaging visuals.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <div class="job-header">
+            <div class="job-title">Data Entry Specialist – AMART Advanced Projects LTD</div>
+            <div class="job-meta">Mar 2020 – Jul 2021 · Khartoum, Sudan</div>
+          </div>
+          <ul>
+            <li>Maintained large volumes of data with <strong>99%</strong> accuracy.</li>
+            <li>Improved record quality and reduced errors through regular checks.</li>
+            <li>Created secure data backups, reducing risk of data loss by <strong>100%</strong>.</li>
+            <li>Helped streamline data workflows, increasing productivity by <strong>20%</strong>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Education & Courses -->
+      <section>
+        <h2>Education & Courses</h2>
+        <p><strong>Bachelor's Degree in Computer Science</strong></p>
+        <p>University of Science and Technology – Sudan (2017 – 2021)</p>
+
+        <div class="job" style="margin-top: 10px;">
+          <p><strong>Selected Courses</strong></p>
+          <ul>
+            <li>Google UX Design Professional Certificate (2023 – 2024)</li>
+            <li>User Experience Design – CalArts (2024)</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Languages & Contact -->
+      <section class="contact-section">
+        <h2>Languages & Contact</h2>
+        <div class="lang-row">
+          <span class="pill">Arabic – Native</span>
+          <span class="pill">English – Fluent</span>
+        </div>
+        <p style="margin-top: 10px;">
+          I am open to full-time, part-time, or remote opportunities in design, IT, and operations.
+          If my profile matches what you are looking for, feel free to reach out:
+          <span class="highlight">amro.khojly108@gmail.com</span>
+        </p>
+        <p class="arabic-note">
+          بالعربي: متاح لفرص عمل في مجالات التصميم (UI/UX & Graphic)، والدعم الفني، والعمليات.
+          لو شايف إن خبرتي تناسب احتياج شركتكم، يسعدني التواصل معكم.
+        </p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
